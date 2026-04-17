@@ -13,7 +13,6 @@ Single sensors (LiDAR or IMU) are insufficient for long-term localization due to
   - EKF-based sensor fusion
 - Implemented across:
   - MATLAB (offline simulation and validation)
-  - ROS2 (distributed system pipeline)
   - Python (lightweight embedded version)
 
 ## Architecture
